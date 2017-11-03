@@ -1,4 +1,4 @@
-(Link to parent doc)
+Start with: https://github.com/opensourceBIM/BIM-Bot-services/wiki
 
 # HTTP
 
