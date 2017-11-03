@@ -42,6 +42,10 @@ The `inputs` array describes the input types this service is able to handle. The
 
 `resourceUrl` is the actual URL the data will be sent to whenever someone wants to invoke the service.
 
+# Authentication
+
+See https://github.com/opensourceBIM/BIM-Bot-services/wiki/OAuth
+
 # Using the resource
 At a certain point, `A` will trigger `B`. This can be triggered manually by a user, or automatically as a response to a newly uploaded revision for example. `A` will send a HTTP POST request to `B` (`resourceUrl`/`id` in the JSON). This POST request should have a HTTP header:
 ```
