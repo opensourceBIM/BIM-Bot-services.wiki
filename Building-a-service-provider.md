@@ -36,14 +36,14 @@ The default URL for this is [server address]/servicelist. The structure of the J
 }
 ```
 
-The `id` is a unique identifier identifying the service. In this case it's a BIMserver OID, but it can be anything.  `name`, `description`, `provider` and `icon` should speak for themselves.
+The `id` is a unique identifier identifying the service. In this case it's a BIMserver OID, but it can be anything.  `name`, `description`, `provider` and `providerIcon` should speak for themselves.
 
 The `inputs` array describes the input types this service is able to handle. The `outputs` array describes which output formats it is able output. The registerUrl, authorizationUrl and tokenUrl are used for OAuth (described later in this document). A list of input/output types can be found here https://github.com/opensourceBIM/BIMserver/wiki/New-remote-service-interface#schemas
 
 `resourceUrl` is the actual URL the data will be sent to whenever someone wants to invoke the service.
 
 # Using the resource
-At a certain point, `A` will trigger `B`. This can be triggered manually by a user, or automatically as a response to a newly uploaded revision for example. `A` will send a HTTP POST request to `B` ("resourceUrl" in the JSON). This POST request should have a HTTP header:
+At a certain point, `A` will trigger `B`. This can be triggered manually by a user, or automatically as a response to a newly uploaded revision for example. `A` will send a HTTP POST request to `B` (`resourceUrl`/`id` in the JSON). This POST request should have a HTTP header:
 ```
 Authorization: Bearer [access_token] (only when using OAuth)
 Input-Type: [The selected input type]
