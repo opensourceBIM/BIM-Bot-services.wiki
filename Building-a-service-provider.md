@@ -42,7 +42,7 @@ The `inputs` array describes the input types this service is able to handle. The
 
 `resourceUrl` is the actual URL the data will be sent to whenever someone wants to invoke the service.
 
-# 4. Using resource
+# Using the resource
 At a certain point, `A` will trigger `B`. This can be triggered manually by a user, or automatically as a response to a newly uploaded revision for example. `A` will send a HTTP POST request to `B` ("resourceUrl" in the JSON). This POST request should have a HTTP header:
 ```
 Authorization: Bearer [access_token] (only when using OAuth)
