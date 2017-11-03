@@ -1,0 +1,29 @@
+Welcome to the BIM-Bot-services wiki!
+
+> Some parts copied from https://github.com/opensourceBIM/BIMserver/wiki/External-services
+
+> Work in progress
+
+# Introduction
+
+BIM is getting more popular and the amount of applications is ever increasing. A lot of applications could benefit from being able to communicate with each other. Because there are a many different data structures (such as IFC, BCF etc...) that can contain BIM data, a very simple and generic protocol has been developed, described in this document.
+
+All communication is based on notifications.
+
+Definitions:
+- `A`: Application that will be sending the notifications, usually triggered by a new revision
+- `B`: Application that will be receiving the notifications (and returns data), in this document also called a "Service Provider"
+
+# Techniques
+- HTTP is used for the transportation of data (https://www.w3.org/Protocols/rfc2616/rfc2616.txt)
+- JSON is used to describe structured data
+
+`A` should be allowed to initiate HTTP connections to all instances of `B` that it wishes to communicate with.
+
+`B` should be allowed to connect to over HTTP, and it should be running a basic web server
+
+The OpenSource BIMserver can be configured for both roles. When configured to be role `A`, it will send notifications when new revisions are checked-in to projects. When configured as `B`, it will be able to receive notifications, run services and then send back the results.
+
+# Build your own "Service Provider" (`B`)
+
+A special page has been made for that:
