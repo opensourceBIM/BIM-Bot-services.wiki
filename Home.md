@@ -28,4 +28,4 @@ The OpenSource BIMserver can be configured for both roles. When configured to be
 
 # Build your own "Service Provider" (`B`)
 
-A special page has been made for that:
+A special page has been made for that: https://github.com/opensourceBIM/BIM-Bot-services/wiki/Building-a-service-provider
