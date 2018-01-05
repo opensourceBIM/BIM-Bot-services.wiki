@@ -40,7 +40,7 @@ The `id` is a unique identifier identifying the service. In this case it's a BIM
 
 The `inputs` array describes the input types this service is able to handle. The `outputs` array describes which output formats it is able output. The registerUrl, authorizationUrl and tokenUrl are used for OAuth (described later in this document). A list of input/output types can be found here https://github.com/opensourceBIM/BIMserver/wiki/New-remote-service-interface#schemas
 
-`resourceUrl` is the actual URL the data will be sent to whenever someone wants to invoke the service.
+`resourceUrl` is part of the actual URL the data will be sent to whenever someone wants to invoke the service.
 
 # Authentication
 
