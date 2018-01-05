@@ -11,7 +11,9 @@ BIM is getting more popular and the amount of applications is ever increasing. A
 All communication is based on notifications.
 
 Definitions:
-- `A`: Application that will be sending the notifications, usually triggered by a new revision
+- `A`: Application that will be sending the notifications, examples:
+    A new revision is uploaded on a BIMserver, this BIMserver sends a notification
+    A user uses a Revit plugin to send a model to a service to check for specific requirements
 - `B`: Application that will be receiving the notifications (and returns data), in this document also called a "Service Provider"
 
 # Techniques
@@ -22,7 +24,7 @@ Definitions:
 
 `B` should be allowed to connect to over HTTP, and it should be running a basic web server
 
-The OpenSource BIMserver can be configured for both roles. When configured to be role `A`, it will send notifications when new revisions are checked-in to projects. When configured as `B`, it will be able to receive notifications, run services and then send back the results.
+The OpenSource BIMserver can be configured for both roles. When configured to be role `A`, it will send notifications when new revisions are checked-in to projects. When configured as `B`, it will be able to receive notifications, run services and then send back the results (it can also optionally store the model+results).
 
 # Build your own "Service Provider" (`B`)
 
