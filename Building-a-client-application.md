@@ -140,7 +140,7 @@ Now it's time to call our BIMbot. Calling BIMbots is done with a HTTP POST. The 
 HTTP Request Headers:
 
 | Header | Value | Example |
-| --- | --- |
+| --- | --- | --- |
 | Input-Type | The Input-Type | IFC_STEP_2X3TC1 |
 | Token | The token, this is the "code" from step 3.3 | |
 
@@ -148,4 +148,18 @@ HTTP Request Body (example):
 ```
 IFC data
 ```
+HTTP Response Headers
+| Header | Value | Example |
+| --- | --- | --- |
+| Output-Type | | UNSTRUCTURED_UTF8_TEXT_1_0 |
+| Data-Title | | BimBotDemoService Results |
+| Content-Type | | text/plain;charset=utf-8 |
+| Content-Length | | 72 |
 
+HTTP Response Body example
+```
+Output Data:
+Number of objects: 1759
+Number of products: 54
+Number of triangles: 912
+```
