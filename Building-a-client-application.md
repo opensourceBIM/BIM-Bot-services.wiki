@@ -133,30 +133,48 @@ The fields available in the redirect are:
 
 > In the oauth demo application, we use the "address" and "soid" to get additional information about the service (it's name basically) to show to the user. In theory both fields can be ignored/are not required.
 
-# 4
+# 4. Calling the BIMbot
 
 Now it's time to call our BIMbot. Calling BIMbots is done with a HTTP POST. The URL of the POST can be constructed by appending "serviceaddress" and "soid", so I guess the "soid" is required after all. In future versions this will probably be just "serviceaddress" to make life easier.
+
+Example post URL: http://localhost:8080/services/3014734
 
 HTTP Request Headers:
 
 | Header | Value | Example |
 | --- | --- | --- |
-| Input-Type | The Input-Type | IFC_STEP_2X3TC1 |
+| Input-Type | The Input-Type (https://github.com/opensourceBIM/BIMserver/wiki/New-remote-service-interface#schemas) | IFC_STEP_2X3TC1 |
 | Token | The token, this is the "code" from step 3.3 | |
 
 HTTP Request Body (example):
 ```
-IFC data
+ISO-10303-21;
+HEADER;
+FILE_DESCRIPTION(('ArchiCAD 11.00 Release 1 generated IFC file.','Build Number of the Ifc 2x3 interface: 63090 (13-06-2008)\X\0A'),'2;1');
+FILE_NAME('S:\\[IFC]\\COMPLETE-BUILDINGS\\FZK-MODELS\\Buerogebaeude-Zones\\ArchiCAD-11\\Institute-Var-2\\IFC2x3\\AC11-Institute-Var-2-IFC.ifc','2008-07-03T15:22:43',('Architect'),('Building Designer Office'),'PreProc - EDM 4.5.0033','Windows System','The authorising person');
+FILE_SCHEMA(('IFC2X3'));
+ENDSEC;
+
+DATA;
+#1= IFCORGANIZATION('GS','Graphisoft','Graphisoft',$,$);
+#5= IFCAPPLICATION(#1,'11.0','ArchiCAD 11.0','ArchiCAD');
+#6= IFCPOSTALADDRESS(.HOME.,'Home Address','private','Germany',$,'3640','Karlsruhe','Baden-Wuerttemberg','76021','Germany');
+#9= IFCPOSTALADDRESS(.OFFICE.,'Office Telecom Address','official','Building 445',$,$,'Eggenstein-Leopoldshafen ','B.-W.','76344','Germany');
+...
+ENDSEC;
+
+END-ISO-10303-21;
 ```
 HTTP Response Headers
+
 | Header | Value | Example |
 | --- | --- | --- |
-| Output-Type | | UNSTRUCTURED_UTF8_TEXT_1_0 |
-| Data-Title | | BimBotDemoService Results |
-| Content-Type | | text/plain;charset=utf-8 |
-| Content-Length | | 72 |
+| Output-Type | Output type (https://github.com/opensourceBIM/BIMserver/wiki/New-remote-service-interface#schemas) | UNSTRUCTURED_UTF8_TEXT_1_0 |
+| Data-Title | The title of the output, given by the service | BimBotDemoService Results |
+| Content-Type | Content-Type | text/plain;charset=utf-8 |
+| Content-Length | Content-Length | 72 |
 
-HTTP Response Body example
+HTTP Response Body (example)
 ```
 Output Data:
 Number of objects: 1759
