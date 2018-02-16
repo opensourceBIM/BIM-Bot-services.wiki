@@ -63,3 +63,54 @@ This service list looks like this:
    ]
 }
 ```
+
+# 3. Start authentication
+
+Authentication happens on a per-user basis. So you can't just store the login credentials of a service provider for all your users. The BIMbots protocol uses OAuth2 to delegate access rights.
+
+## 3.1 Register application
+
+This only has to be done once per `A`-`B` link. Remember that this has to be done again when for example `B` has been reset. A HTTP POST call has to be sent to the `registerUrl` URL.
+
+Request
+```json
+{
+  redirect_url: "redirect url",
+  client_name: "name of this client",
+  client_description: "test",
+  client_icon:  "url to icon",
+  client_url: "url to client website",
+  type: "pull"
+```
+
+Example response
+```json
+{
+  clientId: "client id"
+  clientSecret: "clientSecret"
+  issuedAt: "issued at"
+  expiresIn: "expires in"
+}
+```
+
+All the response values should be stored by system `A`. The meaning of those fields can be found in any OAuth2 documentation.
+
+> When using BIMserver as a service provider (`B`), you can also do this step manually by using BIMvie.ws. Go to Server | OAuth Server and click "Manually register server".
+
+## 3.2 Navigate to authorization URL
+
+After your user or your software has selected the service you want to use from the service list (2) and registered the application you can now redirect your user to the authorization URL of `B`. In most cases, `B` will require the user to login/register with a personal account. After login/registration the user will be presented with a screen where the user can decide whether to allow your application to act on your behalve. Some application will for example require this because running a service will cost you credits.
+
+> When running BIMserver as `B`, the screen the user will be presented with looks like this:
+[image]
+
+The baseURL you'll be redirecting the user to (HTTP GET) can be found in the servicelist (`authorizationUrl`), for example "https://thisisanexperimentalserver.com/oauth/authorize".
+
+The arguments required for this redirect are:
+redirect_uri: URI of the page the user will be redirected to after successful/failed authorization
+response_type: "code"
+client_id: "client_id" (see 3.1)
+auth_type: "service" // Because we want to run a service, other types exist
+state: Stringified JSON in which additional state can be encoded. For running services this is a simple json object with one field called "_serviceName", the value should be the "id" found in (2).
+
+Of course you should make sure that every single field is properly URL encoded.
