@@ -12,17 +12,17 @@ All communication is based on notifications.
 
 Definitions:
 - `A`: Application that will be sending the notifications, examples:
-    A new revision is uploaded on a BIMserver, this BIMserver sends a notification
-    A user uses a Revit plugin to send a model to a service to check for specific requirements
+  -  A new revision is uploaded on a BIMserver, this BIMserver sends a notification
+  -  A user uses a Revit plugin to send a model to a service to check for specific requirements
 - `B`: Application that will be receiving the notifications (and returns data), in this document also called a "Service Provider"
 
 # Techniques
 - HTTP is used for the transportation of data (https://www.w3.org/Protocols/rfc2616/rfc2616.txt)
-- JSON is used to describe structured data
+- JSON is used to describe structured data, where possible. In a few cases data can only be transmitted via HTTP GET parameters or HTTP headers.
 
-`A` should be allowed to initiate HTTP connections to all instances of `B` that it wishes to communicate with.
+`A` should be allowed to initiate HTTP(S) connections to all instances of `B` that it wishes to communicate with.
 
-`B` should be allowed to connect to over HTTP, and it should be running a basic web server
+`B` should be allowed to connect to over HTTP(S), and it should be running a basic web server
 
 The OpenSource BIMserver can be configured for both roles. When configured to be role `A`, it will send notifications when new revisions are checked-in to projects. When configured as `B`, it will be able to receive notifications, run services and then send back the results (it can also optionally store the model+results).
 
