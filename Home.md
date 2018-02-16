@@ -28,6 +28,10 @@ Definitions:
 
 The OpenSource BIMserver can be configured for both roles. When configured to be role `A`, it will send notifications when new revisions are checked-in to projects. When configured as `B`, it will be able to receive notifications, run services and then send back the results (it can also optionally store the model+results).
 
+# Build your own "Client" (`A`)
+
+A special page has been made for that: https://github.com/opensourceBIM/BIM-Bot-services/wiki/Building-a-client-application
+
 # Build your own "Service Provider" (`B`)
 
 A special page has been made for that: https://github.com/opensourceBIM/BIM-Bot-services/wiki/Building-a-service-provider
