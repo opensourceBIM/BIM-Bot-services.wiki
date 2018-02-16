@@ -108,6 +108,7 @@ The baseURL you'll be redirecting the user to (HTTP GET) can be found in the ser
 
 The arguments required for this redirect are:
 | Field | Description |
+|---|---|
 | redirect_uri | URI of the page the user will be redirected to after successful/failed authorization |
 | response_type | "code" |
 | client_id | "client_id" (see 3.1) |
