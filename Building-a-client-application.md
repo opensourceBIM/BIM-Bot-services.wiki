@@ -8,6 +8,31 @@ For convenience, the opensourceBIM group keeps track of a list of known service 
 
 This list can be accessed on the following URL: https://github.com/opensourceBIM/BIMserver-Repository/blob/master/serviceproviders.json
 
+The content looks like this:
+```json
+{
+  "active": [
+    {
+      "name": "Default localdev BIMserver",
+      "description": "Default localdev BIMserver",
+      "listUrl": "http://localhost:8080/servicelist"
+    }, {
+      "name": "2nd localdev BIMserver",
+      "description": "2nd localdev BIMserver",
+      "listUrl": "http://localhost:8081/servicelist"
+    }, {
+      "name": "Default JAR runner",
+      "description": "Default JAR runner",
+      "listUrl": "http://localhost:8082/servicelist"
+    }, {
+      "name": "Experimentalserver.com",
+      "description": "Experimental BIMserver",
+      "listUrl": "https://thisisanexperimentalserver.com/servicelist"
+    }
+  ]
+}
+```
+
 # 2. Get a list of services
 
 The selected service provider provides a URL on which a list of services is made available. For example https://thisisanexperimentalserver.com/servicelist
