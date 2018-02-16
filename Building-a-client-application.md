@@ -102,7 +102,7 @@ All the response values should be stored by system `A`. The meaning of those fie
 After your user or your software has selected the service you want to use from the service list (2) and registered the application you can now redirect your user to the authorization URL of `B`. In most cases, `B` will require the user to login/register with a personal account. After login/registration the user will be presented with a screen where the user can decide whether to allow your application to act on your behalve. Some application will for example require this because running a service will cost you credits.
 
 > When running BIMserver as `B`, the screen the user will be presented with looks like this:
-[image]
+
 
 The baseURL you'll be redirecting the user to (HTTP GET) can be found in the servicelist (`authorizationUrl`), for example "https://thisisanexperimentalserver.com/oauth/authorize".
 
