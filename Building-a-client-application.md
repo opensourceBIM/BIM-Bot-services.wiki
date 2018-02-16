@@ -1,6 +1,6 @@
 This page describes what to do if you want to run services.
 
-1. Get a list of service providers
+# 1. Get a list of service providers
 
 This step is optional if you already known your service provider, or if you provide your own service provider.
 
