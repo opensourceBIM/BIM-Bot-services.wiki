@@ -107,8 +107,9 @@ After your user or your software has selected the service you want to use from t
 The baseURL you'll be redirecting the user to (HTTP GET) can be found in the servicelist (`authorizationUrl`), for example "https://thisisanexperimentalserver.com/oauth/authorize".
 
 The arguments required for this redirect are:
+
 | Field | Description |
-|---|---|
+| --- | --- |
 | redirect_uri | URI of the page the user will be redirected to after successful/failed authorization |
 | response_type | "code" |
 | client_id | "client_id" (see 3.1) |
@@ -116,3 +117,35 @@ The arguments required for this redirect are:
 | state | Stringified JSON in which additional state can be encoded. For running services this is a simple json object with one field called "_serviceName", the value should be the "id" found in (2). |
 
 Of course you should make sure that every single field is properly URL encoded.
+
+## 3.3 Handling the redirect and storing the authorization
+
+Whatever happens after the redirect is basically a black box for application `A`. The application comes back alive when the redirected URL gets called. You should make sure your application actually does detect this URL (pattern).
+
+The fields available in the redirect are:
+
+| Field | Description |
+| --- | --- |
+| code | The authorization code, this is what your application can now use to run services on `B` for this user, make sure you store it |
+| address | Address for API calls on `B`, this is where stuff gets weird. We need this URL to be able to calls on BIMserver, but what does this address mean on non-BIMserver applications, I no have no idea. |
+| soid | The Service Object Identifier, also very BIMserver specific. This is the unique ID of the selected user configuration for the specified service on BIMserver. |
+| serviceaddress | URL to which the actual service input can be sent |
+
+> In the oauth demo application, we use the "address" and "soid" to get additional information about the service (it's name basically) to show to the user. In theory both fields can be ignored/are not required.
+
+# 4
+
+Now it's time to call our BIMbot. Calling BIMbots is done with a HTTP POST. The URL of the POST can be constructed by appending "serviceaddress" and "soid", so I guess the "soid" is required after all. In future versions this will probably be just "serviceaddress" to make life easier.
+
+HTTP Request Headers:
+
+| Header | Value | Example |
+| --- | --- |
+| Input-Type | The Input-Type | IFC_STEP_2X3TC1 |
+| Token | The token, this is the "code" from step 3.3 | |
+
+HTTP Request Body (example):
+```
+IFC data
+```
+
