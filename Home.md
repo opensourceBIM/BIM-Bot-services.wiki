@@ -16,7 +16,7 @@ Definitions:
   -  A user uses a Revit plugin to send a model to a service to check for specific requirements
 - `B`: Application that will be receiving the notifications (and returns data), in this document also called a "Service Provider", examples:
   - A BIMserver receives a notification via HTTP that contains an IFC file, this IFC file is stored, geometry is generated, and the results of one of the internal services is sent back (and also stored)
-  - A PHP website receives a notification that contains a BCF-file. It stored the BCF on disk, unzips it, extracts and stores the images and other content and puts the rest in a database.
+  - A PHP website receives a notification that contains a BCF-file. It stores the BCF on disk, unzips it, extracts and stores the images and other content and puts the rest in a database.
 
 # Techniques
 - HTTP is used for the transportation of data (https://www.w3.org/Protocols/rfc2616/rfc2616.txt)
