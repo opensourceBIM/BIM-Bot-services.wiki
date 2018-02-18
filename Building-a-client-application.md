@@ -133,6 +133,9 @@ The fields available in the redirect are:
 
 > In the oauth demo application, we use the "address" and "soid" to get additional information about the service (it's name basically) to show to the user. In theory both fields can be ignored/are not required.
 
+# 3.4 Getting an access token
+This step is currently not implemented, so you can just skip it, also refresh tokens are not implemented.
+
 # 4. Calling the BIMbot
 
 Now it's time to call our BIMbot. Calling BIMbots is done with a HTTP POST. The URL of the POST can be constructed by appending "serviceaddress" and "soid", so I guess the "soid" is required after all. In future versions this will probably be just "serviceaddress" to make life easier.
@@ -143,7 +146,7 @@ HTTP Request Headers:
 
 | Header | Value | Example |
 | --- | --- | --- |
-| Input-Type | The Input-Type (https://github.com/opensourceBIM/BIMserver/wiki/New-remote-service-interface#schemas) | IFC_STEP_2X3TC1 |
+| Input-Type | The [Input-Type](https://github.com/opensourceBIM/BIMserver/wiki/New-remote-service-interface#schemas) | IFC_STEP_2X3TC1 |
 | Token | The token, this is the "code" from step 3.3 | |
 
 HTTP Request Body (example):
