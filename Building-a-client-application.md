@@ -99,7 +99,7 @@ All the response values should be stored by system `A`. The meaning of those fie
 
 ## 3.2 Navigate to authorization URL
 
-After your user or your software has selected the service you want to use from the service list (2) and registered the application you can now redirect your user to the authorization URL of `B`. In most cases, `B` will require the user to login/register with a personal account. After login/registration the user will be presented with a screen where the user can decide whether to allow your application to act on your behalve. Some application will for example require this because running a service will cost you credits.
+After the user or your application has selected the service from the service list [2](https://github.com/opensourceBIM/BIM-Bot-services/wiki/Building-a-client-application#2-get-a-list-of-services) and registered the application you can now redirect your user to the authorization URL of `B`. In most cases, `B` will require the user to login/register with a personal account. After login/registration the user will be presented with a screen where the user can decide whether to allow your application to act on your behalf. Some application will for example require this because running a service will cost you credits it will access private data.
 
 > When running BIMserver as `B`, the screen the user will be presented with looks like this:
 ![](https://github.com/opensourceBIM/BIMserver/blob/master/Documentation/img/oauthbimviews.png)
@@ -112,9 +112,9 @@ The arguments required for this redirect are:
 | --- | --- |
 | redirect_uri | URI of the page the user will be redirected to after successful/failed authorization |
 | response_type | "code" |
-| client_id | "client_id" (see 3.1) |
+| client_id | "client_id" (see [3.1](https://github.com/opensourceBIM/BIM-Bot-services/wiki/Building-a-client-application#31-register-application)) |
 | auth_type | "service" // Because we want to run a service, other types exist |
-| state | Stringified JSON in which additional state can be encoded. For running services this is a simple json object with one field called "_serviceName", the value should be the "id" found in (2). |
+| state | Stringified JSON in which additional state can be encoded. For running services this is a simple json object with one field called "_serviceName", the value should be the "id" found in [2](https://github.com/opensourceBIM/BIM-Bot-services/wiki/Building-a-client-application#2-get-a-list-of-services). |
 
 Of course you should make sure that every single field is properly URL encoded.
 
