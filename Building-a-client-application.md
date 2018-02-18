@@ -75,21 +75,21 @@ This only has to be done once per `A`-`B` link. Remember that this has to be don
 Request
 ```json
 {
-  redirect_url: "redirect url",
-  client_name: "name of this client",
-  client_description: "test",
-  client_icon:  "url to icon",
-  client_url: "url to client website",
-  type: "pull"
+  "redirect_url": "redirect url",
+  "client_name": "name of this client",
+  "client_description": "test",
+  "client_icon":  "url to icon",
+  "client_url": "url to client website",
+  "type": "pull"
 ```
 
 Example response
 ```json
 {
-  clientId: "client id"
-  clientSecret: "clientSecret"
-  issuedAt: "issued at"
-  expiresIn: "expires in"
+  "clientId": "client id"
+  "clientSecret": "clientSecret"
+  "issuedAt": "issued at"
+  "expiresIn": "expires in"
 }
 ```
 
