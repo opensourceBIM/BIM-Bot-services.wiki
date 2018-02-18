@@ -142,14 +142,14 @@ Now it's time to call our BIMbot. Calling BIMbots is done with a HTTP POST. The 
 
 Example post URL: http://localhost:8080/services/3014734
 
-HTTP Request Headers:
+**HTTP Request Headers:**
 
 | Header | Value | Example |
 | --- | --- | --- |
 | Input-Type | The [Input-Type](https://github.com/opensourceBIM/BIMserver/wiki/New-remote-service-interface#schemas) | IFC_STEP_2X3TC1 |
 | Token | The token, this is the "code" from step 3.3 | |
 
-HTTP Request Body (example):
+**HTTP Request Body (example):**
 ```
 ISO-10303-21;
 HEADER;
@@ -168,7 +168,7 @@ ENDSEC;
 
 END-ISO-10303-21;
 ```
-HTTP Response Headers
+**HTTP Response Headers**
 
 | Header | Value | Example |
 | --- | --- | --- |
@@ -177,7 +177,7 @@ HTTP Response Headers
 | Content-Type | Content-Type | text/plain;charset=utf-8 |
 | Content-Length | Content-Length | 72 |
 
-### HTTP Response Body (example)
+**HTTP Response Body (example)**
 ```
 Output Data:
 Number of objects: 1759
