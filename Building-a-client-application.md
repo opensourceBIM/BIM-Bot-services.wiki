@@ -177,7 +177,7 @@ HTTP Response Headers
 | Content-Type | Content-Type | text/plain;charset=utf-8 |
 | Content-Length | Content-Length | 72 |
 
-HTTP Response Body (example)
+### HTTP Response Body (example)
 ```
 Output Data:
 Number of objects: 1759
