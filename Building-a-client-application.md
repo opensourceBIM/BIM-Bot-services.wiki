@@ -86,9 +86,9 @@ Request
 Example response
 ```json
 {
-  "clientId": "client id"
-  "clientSecret": "clientSecret"
-  "issuedAt": "issued at"
+  "clientId": "client id",
+  "clientSecret": "clientSecret",
+  "issuedAt": "issued at",
   "expiresIn": "expires in"
 }
 ```
