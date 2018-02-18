@@ -169,7 +169,7 @@ HTTP Response Headers
 
 | Header | Value | Example |
 | --- | --- | --- |
-| Output-Type | Output type (https://github.com/opensourceBIM/BIMserver/wiki/New-remote-service-interface#schemas) | UNSTRUCTURED_UTF8_TEXT_1_0 |
+| Output-Type | [Output type](https://github.com/opensourceBIM/BIMserver/wiki/New-remote-service-interface#schemas) | UNSTRUCTURED_UTF8_TEXT_1_0 |
 | Data-Title | The title of the output, given by the service | BimBotDemoService Results |
 | Content-Type | Content-Type | text/plain;charset=utf-8 |
 | Content-Length | Content-Length | 72 |
