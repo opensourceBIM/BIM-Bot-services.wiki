@@ -116,7 +116,7 @@ The arguments required for this redirect are:
 | response_type | "code" |
 | client_id | "client_id" (see [3.1](https://github.com/opensourceBIM/BIM-Bot-services/wiki/Building-a-client-application#31-register-application)) |
 | auth_type | "service" // Because we want to run a service, other types exist |
-| state | Stringified JSON in which additional state can be encoded. For running services this is a simple json object with one field called "_serviceName", the value should be the "id" found in [2](https://github.com/opensourceBIM/BIM-Bot-services/wiki/Building-a-client-application#2-get-a-list-of-services). |
+| state | Stringified JSON in which additional state can be encoded. For running services this is a simple json object with one field called "_serviceName", the value should be the "name" found in [2](https://github.com/opensourceBIM/BIM-Bot-services/wiki/Building-a-client-application#2-get-a-list-of-services). |
 
 Of course you should make sure that every single field is properly URL encoded.
 
