@@ -85,13 +85,13 @@ Request
   "type": "pull"
 ```
 
-Example response
+Example response (without the quotes)
 ```json
 {
-  "clientId": "client id",
-  "clientSecret": "clientSecret",
-  "issuedAt": "issued at",
-  "expiresIn": "expires in"
+  "client_id": "client id",
+  "client_secret": "clientSecret",
+  "issued_at": "issued at",
+  "expires_in": "expires in"
 }
 ```
 
