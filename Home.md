@@ -1,8 +1,6 @@
 Welcome to the BIM-Bot-services wiki!
 
-> Some parts copied from https://github.com/opensourceBIM/BIMserver/wiki/External-services
-
-> Work in progress
+> Some parts of this page have been moved from https://github.com/opensourceBIM/BIMserver/wiki/External-services
 
 # Introduction
 
