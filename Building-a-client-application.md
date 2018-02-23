@@ -1,3 +1,4 @@
+Start with: https://github.com/opensourceBIM/BIM-Bot-services/wiki
 This page describes what to do if you want to run services.
 
 # 1. Get a list of service providers
