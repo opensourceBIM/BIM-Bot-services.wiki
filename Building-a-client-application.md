@@ -146,7 +146,7 @@ Example post URL: http://localhost:8080/services/3014734
 
 | Header | Value | Example |
 | --- | --- | --- |
-| Input-Type | The [Input-Type](https://github.com/opensourceBIM/BIMserver/wiki/New-remote-service-interface#schemas) | IFC_STEP_2X3TC1 |
+| Input-Type | The [Input-Type](https://github.com/opensourceBIM/BIM-Bot-services/wiki/Schemas) | IFC_STEP_2X3TC1 |
 | Token | The token, this is the "code" from step 3.3 | |
 
 **HTTP Request Body (example):**
@@ -172,7 +172,7 @@ END-ISO-10303-21;
 
 | Header | Value | Example |
 | --- | --- | --- |
-| Output-Type | [Output type](https://github.com/opensourceBIM/BIMserver/wiki/New-remote-service-interface#schemas) | UNSTRUCTURED_UTF8_TEXT_1_0 |
+| Output-Type | [Output type](https://github.com/opensourceBIM/BIM-Bot-services/wiki/Schemas) | UNSTRUCTURED_UTF8_TEXT_1_0 |
 | Data-Title | The title of the output, given by the service | BimBotDemoService Results |
 | Content-Type | Content-Type | text/plain;charset=utf-8 |
 | Content-Length | Content-Length | 72 |
