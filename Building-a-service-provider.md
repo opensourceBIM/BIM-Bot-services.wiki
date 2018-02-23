@@ -78,8 +78,8 @@ Host: test.logic-labs.nl
 Connection: Keep-Alive  
 User-Agent: Apache-HttpClient/4.5.1 (Java/1.8.0_101)
 Accept-Encoding: gzip,deflate 
-Input-Type: "IFC_STEP_2x3TC1"
-Output-Type: "VALIDATION_JSON_1_0"
+Input-Type: IFC_STEP_2X3TC1
+Output-Type: VALIDATION_JSON_1_0
 ```
 HTTP Request Body
 ```ifc
