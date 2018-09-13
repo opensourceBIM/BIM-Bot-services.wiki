@@ -112,7 +112,7 @@ The arguments required for this redirect are:
 
 | Field | Description |
 | --- | --- |
-| redirect_uri | URI of the page the user will be redirected to after successful/failed authorization, you can use the special value "SHOW_CODE" if your application is not webbased and you want the user to copy&paste the code to your application |
+| redirect_uri | URI of the page the user will be redirected to after successful/failed authorization. You can use the special value "SHOW_CODE" if your application is not webbased and you want the user to copy&paste the code to your application. |
 | response_type | "code" |
 | client_id | "client_id" (see [3.1](https://github.com/opensourceBIM/BIM-Bot-services/wiki/Building-a-client-application#31-register-application)) |
 | auth_type | "service" // Because we want to run a service, other types exist |
@@ -149,6 +149,7 @@ Example post URL: http://localhost:8080/services/3014734
 | Header | Value | Example |
 | --- | --- | --- |
 | Input-Type | The [Input-Type](https://github.com/opensourceBIM/BIM-Bot-services/wiki/Schemas) | IFC_STEP_2X3TC1 |
+| Context-Id | (Optional) A Context-Id, you can only provide this when this is the second time running this service. By sending it you indicate that this model you are sending belongs to the same context (project for example). Some servers might be able to do something with it (e.a. store all models together in the same project).
 | Token | The token, this is the "code" from step 3.3 | |
 
 **HTTP Request Body (example):**
@@ -178,6 +179,7 @@ END-ISO-10303-21;
 | Data-Title | The title of the output, given by the service | BimBotDemoService Results |
 | Content-Type | Content-Type | text/plain;charset=utf-8 |
 | Content-Length | Content-Length | 72 |
+| Context-Id | | |
 
 **HTTP Response Body (example)**
 ```
