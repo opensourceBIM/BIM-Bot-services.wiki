@@ -112,7 +112,7 @@ The arguments required for this redirect are:
 
 | Field | Description |
 | --- | --- |
-| redirect_uri | URI of the page the user will be redirected to after successful/failed authorization |
+| redirect_uri | URI of the page the user will be redirected to after successful/failed authorization, you can use the special value "SHOW_CODE" if your application is not webbased and you want the user to copy&paste the code to your application |
 | response_type | "code" |
 | client_id | "client_id" (see [3.1](https://github.com/opensourceBIM/BIM-Bot-services/wiki/Building-a-client-application#31-register-application)) |
 | auth_type | "service" // Because we want to run a service, other types exist |
