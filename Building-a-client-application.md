@@ -179,7 +179,7 @@ END-ISO-10303-21;
 | Data-Title | The title of the output, given by the service | BimBotDemoService Results |
 | Content-Type | Content-Type | text/plain;charset=utf-8 |
 | Content-Length | Content-Length | 72 |
-| Context-Id | Some servers create a context when a service is ran, in those cases a Context-Id is returned. A client can decide to store this Context-Id and send it as an HTTP whenever the service is being ran on the same project for example. | |
+| Context-Id | Some servers create a context when a service is being run, in those cases a Context-Id is returned. A client can decide to store this Context-Id and send it as an HTTP whenever the service is being run on the same project for example. | |
 
 **HTTP Response Body (example)**
 ```
