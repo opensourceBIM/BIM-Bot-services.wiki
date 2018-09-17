@@ -146,11 +146,12 @@ Example post URL: http://localhost:8080/services/3014734
 
 **HTTP Request Headers:**
 
-| Header | Value | Example |
+| Header | Optional | Value | Example |
 | --- | --- | --- |
-| Input-Type | The [Input-Type](https://github.com/opensourceBIM/BIM-Bot-services/wiki/Schemas) | IFC_STEP_2X3TC1 |
-| Context-Id | (Optional) A Context-Id, you can only provide this when this is the second time running this service. By sending it you indicate that this model you are sending belongs to the same context (project for example). Some servers might be able to do something with it (e.a. store all models together in the same project).
-| Token | The token, this is the "code" from step 3.3 | |
+| Input-Type | No | The [Input-Type](https://github.com/opensourceBIM/BIM-Bot-services/wiki/Schemas) | IFC_STEP_2X3TC1 |
+| Context-Id | Yes | A Context-Id, you can only provide this when this is the second time running this service. By sending it you indicate that this model you are sending belongs to the same context (project for example). Some servers might be able to do something with it (e.a. store all models together in the same project).
+| Token | No | The token, this is the "code" from step 3.3 | |
+| Accept-Flow | No | A list of flow-types this client accepts. The preferred flow should come first. Depending on the capabilities of `B` and the information sent as Accept-Flow a specific flow will be used. Current types: "SYNC": "ASYNC_WS" |
 
 **HTTP Request Body (example):**
 ```
