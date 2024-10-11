@@ -37,7 +37,7 @@ The content looks like this:
 
 # 2. Get a list of services
 
-The selected service provider provides a URL on which a list of services is made available. For example https://thisisanexperimentalserver.com/servicelist
+The selected service provider provides a URL on which a list of services is made available. For example `https://thisisanexperimentalserver.com/servicelist`
 
 This service list looks like this:
 ```json
@@ -106,7 +106,7 @@ After the user or your application has selected the service from the service lis
 > When running BIMserver as `B`, the screen the user will be presented with looks like this:
 ![](https://github.com/opensourceBIM/BIMserver/blob/master/Documentation/img/oauthbimviews.png)
 
-The baseURL you'll be redirecting the user to (HTTP GET) can be found in the servicelist (`authorizationUrl`), for example "https://thisisanexperimentalserver.com/oauth/authorize".
+The baseURL you'll be redirecting the user to (HTTP GET) can be found in the servicelist (`authorizationUrl`), for example `https://thisisanexperimentalserver.com/oauth/authorize`.
 
 The arguments required for this redirect are:
 
@@ -140,9 +140,9 @@ This step is currently not implemented, so you can just skip it, also refresh to
 
 # 4. Calling the BIMbot
 
-Now it's time to call our BIMbot. Calling BIMbots is done with a HTTP POST. The URL of the POST can be constructed by appending "serviceaddress" and "soid", so I guess the "soid" is required after all. In future versions this will probably be just "serviceaddress" to make life easier.
+Now it's time to call our BIMbot. Calling BIMbots is done with a HTTP POST. The URL of the POST can be constructed by appending `serviceaddress` and `soid`, so I guess the `soid` is required after all. In future versions this will probably be just `serviceaddress` to make life easier.
 
-Example post URL: http://localhost:8080/services/3014734
+Example post URL: `http://localhost:8080/services/3014734`
 
 **HTTP Request Headers:**
 
