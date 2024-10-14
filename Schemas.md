@@ -10,8 +10,8 @@
 | IFC_JSON_4 | application/json | No formal specification |
 | IFC_JSON_GEOM_2X3TC1 | application/json | No formal specification |
 | IFC_JSON_GEOM_4 | application/json | No formal specification |
-| BCF_ZIP_1_0 | application/zip | http://www.buildingsmart-tech.org/specifications/bcf-releases/bcfxml-v1 |
-| BCF_ZIP_2_0 | application/zip | https://github.com/BuildingSMART/BCF-XML |
+| BCF_ZIP_1_0 | application/zip | https://web.archive.org/web/20190525010907/http://www.buildingsmart-tech.org/specifications/bcf-releases/bcfxml-v1 |
+| BCF_ZIP_2_0 | application/zip | https://github.com/buildingSMART/BCF-XML/tree/release_2_0 |
 | GLTF_1_0 | model/gltf+json | https://github.com/KhronosGroup/glTF/blob/main/specification/1.0/README.md|
 | GLTF_BIN_1_0 | model/gltf.binary | https://github.com/KhronosGroup/glTF/blob/main/extensions/1.0/Khronos/KHR_binary_glTF/README.md |
 | COLLADA_1_5 | model/vnd.collada+xml | https://www.khronos.org/files/collada_spec_1_5.pdf |
